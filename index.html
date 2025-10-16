@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Aritmatika Cerdas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Latihan Aritmatika 🧠</h1>
+
+        <div id="settings-container">
+            <h2>Pengaturan Latihan</h2>
+            
+            <div class="options-group">
+                <label for="operator-select">Pilih Operator:</label>
+                <select id="operator-select">
+                    <option value="+">Penjumlahan (+)</option>
+                    <option value="-">Pengurangan (-)</option>
+                    <option value="*">Perkalian (*)</option>
+                    <option value="/">Pembagian (/)</option>
+                </select>
+            </div>
+
+            <div id="multiplication-settings" class="options-group hidden">
+                <label for="table-select">Pilih Fokus Perkalian:</label>
+                <select id="table-select">
+                    <option value="all">Semua (Acak)</option>
+                    <option value="1">Perkalian 1</option>
+                    <option value="2">Perkalian 2</option>
+                    <option value="3">Perkalian 3</option>
+                    <option value="4">Perkalian 4</option>
+                    <option value="5">Perkalian 5</option>
+                    <option value="6">Perkalian 6</option>
+                    <option value="7">Perkalian 7</option>
+                    <option value="8">Perkalian 8</option>
+                    <option value="9">Perkalian 9</option>
+                    <option value="10">Perkalian 10</option>
+                </select>
+            </div>
+            <div class="options-group">
+                <label for="order-select">Urutan Soal:</label>
+                <select id="order-select">
+                    <option value="random">Acak</option>
+                    <option value="sequential">Berurut</option>
+                </select>
+            </div>
+            
+            <button id="start-btn">Mulai Latihan!</button>
+        </div>
+
+        <div id="quiz-container" class="hidden">
+            <div id="score-container">
+                Skor: <span id="score">0</span>
+            </div>
+    
+            <div id="question-container"></div>
+    
+            <input type="number" id="answer-input" placeholder="Masukkan jawabanmu...">
+            
+            <button id="submit-btn">Kirim</button>
+    
+            <p id="result-text"></p>
+
+            <button id="back-to-settings-btn">Kembali ke Pengaturan</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
